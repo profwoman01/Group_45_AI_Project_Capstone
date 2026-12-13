@@ -1,0 +1,121 @@
+request_id,family_id,split,language,intent,text
+REQ-001,FAM-01,train,en,deadlines,When is the final closing date for the 2026/2027 bursary application?
+REQ-002,FAM-01,train,pcm,deadlines,When dem go finally close dis 2026/2027 bursary application?
+REQ-003,FAM-02,train,en,deadlines,Can I still submit my bursary form on June 10?
+REQ-004,FAM-02,train,pcm,deadlines,I fit still submit my bursary form on June 10?
+REQ-005,FAM-03,train,en,deadlines,What time does the bursary portal shut down on the closing day?
+REQ-006,FAM-03,train,pcm,deadlines,Which time bursary portal go lock on di last day?
+REQ-007,FAM-04,train,en,deadlines,Has the bursary application deadline been extended or brought forward?
+REQ-008,FAM-04,train,pcm,deadlines,Dem extend di bursary closing date abi dem bring am forward?
+REQ-009,FAM-05,train,en,deadlines,How long after the closing date will shortlisted students receive an email?
+REQ-010,FAM-05,train,pcm,deadlines,"After application close, how many weeks e go take before shortlisted people see email?"
+REQ-011,FAM-06,train,en,deadlines,Within how many working days is the bursary money paid after the final list comes out?
+REQ-012,FAM-06,train,pcm,deadlines,How many working days e go take before dem pay di bursary money after final list comot?
+REQ-013,FAM-07,train,en,deadlines,What are the opening and closing hours for physical verification at Room 14?
+REQ-014,FAM-07,train,pcm,deadlines,From which time to which time dem dey do physical verification for Room 14?
+REQ-015,FAM-08,train,en,deadlines,How early before the deadline must I report a Remita RRR generation issue?
+REQ-016,FAM-08,train,pcm,deadlines,How many hours before closing date I suppose report RRR portal wahala?
+REQ-017,FAM-09,train,en,deadlines,Is physical verification open on weekends or only Monday to Friday?
+REQ-018,FAM-09,train,pcm,deadlines,Dem dey do physical verification on weekend abi na only Monday reach Friday?
+REQ-019,FAM-10,train,en,deadlines,Will the portal accept late document uploads after 11:59 PM on the due date?
+REQ-020,FAM-10,train,pcm,deadlines,Portal go still gree collect late upload after 11:59 PM on di deadline day?
+REQ-021,FAM-11,val,en,deadlines,What is the new amended closing date for the undergraduate bursary?
+REQ-022,FAM-11,val,pcm,deadlines,Wetin be di new amended closing date for dis undergraduate bursary?
+REQ-023,FAM-12,val,en,deadlines,Am I too late to apply if I try submitting on 8 June 2026?
+REQ-024,FAM-12,val,pcm,deadlines,I don late to apply if I try submit on 8 June 2026?
+REQ-025,FAM-13,val,en,deadlines,How many days does Treasury take to disburse funds once verification is published?
+REQ-026,FAM-13,val,pcm,deadlines,How many days Treasury dey take send alert once dem publish verification list?
+REQ-027,FAM-14,test,en,deadlines,Did the May 20 amendment change the June 12 deadline to June 5?
+REQ-028,FAM-14,test,pcm,deadlines,Dat May 20 amendment change di June 12 deadline reach June 5?
+REQ-029,FAM-15,test,en,deadlines,By what deadline must RRR validation complaints reach the helpdesk counter?
+REQ-030,FAM-15,test,pcm,deadlines,Before which time RRR validation complaint must reach helpdesk counter?
+REQ-031,FAM-16,train,en,eligibility,What is the minimum CGPA required for returning students in Arts and Management?
+REQ-032,FAM-16,train,pcm,eligibility,Wetin be di minimum CGPA wey returning students for Arts and Management must get?
+REQ-033,FAM-17,train,en,eligibility,Can a part-time or sandwich student apply for the LVUT bursary grant?
+REQ-034,FAM-17,train,pcm,eligibility,Part-time or sandwich student fit apply for dis LVUT bursary grant?
+REQ-035,FAM-18,train,en,eligibility,Are final-year spillover students qualified to receive the bursary?
+REQ-036,FAM-18,train,pcm,eligibility,Final-year spillover students qualify to collect dis bursary?
+REQ-037,FAM-19,train,en,eligibility,How many carryover courses am I allowed to have and still remain eligible?
+REQ-038,FAM-19,train,pcm,eligibility,How many carryover courses person fit get and still qualify for bursary?
+REQ-039,FAM-20,train,en,eligibility,Can I apply if I already hold a TETFund or NNPC scholarship?
+REQ-040,FAM-20,train,pcm,eligibility,I fit still apply if I don already get TETFund or NNPC scholarship?
+REQ-041,FAM-21,train,en,eligibility,What percentage of my session tuition fees must I pay before applying?
+REQ-042,FAM-21,train,pcm,eligibility,How many percent of my school fees I must don pay before I fit apply?
+REQ-043,FAM-22,train,en,eligibility,Did the May 25 notice lower the CGPA cutoff for Engineering students?
+REQ-044,FAM-22,train,pcm,eligibility,Dat May 25 notice reduce di CGPA cutoff for Engineering students?
+REQ-045,FAM-23,train,en,eligibility,Is a student with an active disciplinary sanction allowed to apply?
+REQ-046,FAM-23,train,pcm,eligibility,Student wey get disciplinary case fit apply for dis grant?
+REQ-047,FAM-24,train,en,eligibility,Can I use my parent's bank account or a microfinance wallet for disbursement?
+REQ-048,FAM-24,train,pcm,eligibility,I fit use my papa bank account or microfinance wallet collect di bursary?
+REQ-049,FAM-25,train,en,eligibility,Does the 2.75 CGPA rule apply to Environmental Design students too?
+REQ-050,FAM-25,train,pcm,eligibility,Dat 2.75 CGPA rule reach Environmental Design students too?
+REQ-051,FAM-26,val,en,eligibility,I am in 300 Level Physical Sciences with a 2.82 CGPA; do I qualify?
+REQ-052,FAM-26,val,pcm,eligibility,I dey 300 Level Physical Sciences and my CGPA na 2.82; I qualify?
+REQ-053,FAM-27,val,en,eligibility,Who qualifies for the special need or indigent student supplement?
+REQ-054,FAM-27,val,pcm,eligibility,Na who qualify for dat indigent or special need student supplement?
+REQ-055,FAM-28,val,en,eligibility,Can a state scholarship beneficiary combine that award with the LVUT bursary?
+REQ-056,FAM-28,val,pcm,eligibility,Person wey dey collect state scholarship fit join am with LVUT bursary?
+REQ-057,FAM-29,test,en,eligibility,"If I have three failed courses from last session, am I disqualified?"
+REQ-058,FAM-29,test,pcm,eligibility,"If I get three carryover courses from last session, dem go disqualify me?"
+REQ-059,FAM-30,test,en,eligibility,I have only paid 50 percent of my tuition fees; can I still apply?
+REQ-060,FAM-30,test,pcm,eligibility,Na only 50 percent of my tuition fees I don pay; I fit still apply?
+REQ-061,FAM-31,train,en,required_documents,Which four mandatory documents must every bursary applicant upload?
+REQ-062,FAM-31,train,pcm,required_documents,Which four compulsory papers every bursary applicant must upload?
+REQ-063,FAM-32,train,en,required_documents,What extra academic document is required for students in 200 Level and above?
+REQ-064,FAM-32,train,pcm,required_documents,Which extra school paper 200 Level students and above must upload?
+REQ-065,FAM-33,train,en,required_documents,What should a 100 Level student upload instead of a departmental transcript?
+REQ-066,FAM-33,train,pcm,required_documents,Wetin 100 Level student go upload instead of departmental transcript?
+REQ-067,FAM-34,train,en,required_documents,Does my first semester course registration form need a stamp before scanning?
+REQ-068,FAM-34,train,pcm,required_documents,My first semester course form need stamp before I scan am?
+REQ-069,FAM-35,train,en,required_documents,Will the screening team accept a bank transfer screenshot instead of an official receipt?
+REQ-070,FAM-35,train,pcm,required_documents,Screening people go collect bank transfer screenshot instead of official bursary receipt?
+REQ-071,FAM-36,train,en,required_documents,Who needs to endorse my unofficial transcript from the Exams and Records portal?
+REQ-072,FAM-36,train,pcm,required_documents,Na who suppose sign or endorse my unofficial transcript from Exams and Records?
+REQ-073,FAM-37,train,en,required_documents,What document proves my disability status for the physically challenged grant?
+REQ-074,FAM-37,train,pcm,required_documents,Which paper go show say I get disability for dat physically challenged grant?
+REQ-075,FAM-38,train,en,required_documents,Where do I get the attestation required for the indigent student supplement?
+REQ-076,FAM-38,train,pcm,required_documents,Where I go collect dat attestation paper for indigent student supplement?
+REQ-077,FAM-39,train,en,required_documents,In what file format must all supporting documents be uploaded on the portal?
+REQ-078,FAM-39,train,pcm,required_documents,Which file format we suppose use upload all our supporting papers for portal?
+REQ-079,FAM-40,train,en,required_documents,What identity records must match my bank account name and BVN?
+REQ-080,FAM-40,train,pcm,required_documents,Which ID details must match my bank account name and BVN?
+REQ-081,FAM-41,val,en,required_documents,Do I need an LGA Certificate of Origin to complete my bursary upload?
+REQ-082,FAM-41,val,pcm,required_documents,I need LGA Certificate of Origin to complete my bursary upload?
+REQ-083,FAM-42,val,en,required_documents,What happens if I upload a blurry scan or an unstamped course form?
+REQ-084,FAM-42,val,pcm,required_documents,Wetin go happen if I upload blurry scan or course form wey dem no stamp?
+REQ-085,FAM-43,test,en,required_documents,List the papers a 200 Level student needs to attach on the bursary portal.
+REQ-086,FAM-43,test,pcm,required_documents,List di papers wey 200 Level student need attach for bursary portal.
+REQ-087,FAM-44,test,en,required_documents,Is a JAMB admission letter required for returning 300 Level applicants?
+REQ-088,FAM-44,test,pcm,required_documents,Returning 300 Level student need upload JAMB admission letter?
+REQ-089,FAM-45,test,en,required_documents,Which medical proof is needed for the physically challenged student grant?
+REQ-090,FAM-45,test,pcm,required_documents,Which medical proof dem need for physically challenged student grant?
+REQ-091,FAM-46,train,en,fees,How much is the portal processing fee for standard undergraduate applicants?
+REQ-092,FAM-46,train,pcm,fees,How much be di portal processing fee for normal undergraduate applicants?
+REQ-093,FAM-47,train,en,fees,"Is the 2,500 naira bursary processing fee refundable if I am not selected?"
+REQ-094,FAM-47,train,pcm,fees,"Dat 2,500 naira processing fee dey refundable if dem no pick me?"
+REQ-095,FAM-48,train,en,fees,How much annual grant does a standard Arts or Management student receive?
+REQ-096,FAM-48,train,pcm,fees,How much annual grant normal Arts or Management student dey collect?
+REQ-097,FAM-49,train,en,fees,What is the annual bursary award amount for Engineering and Applied Sciences?
+REQ-098,FAM-49,train,pcm,fees,How much be di yearly bursary money for Engineering and Applied Sciences?
+REQ-099,FAM-50,train,en,fees,Do indigent or physically challenged students pay any portal processing fee?
+REQ-100,FAM-50,train,pcm,fees,Indigent or physically challenged students dey pay any portal processing fee?
+REQ-101,FAM-51,train,en,fees,Through which payment channel is the bursary processing fee paid?
+REQ-102,FAM-51,train,pcm,fees,Through which payment channel person dey pay di bursary processing fee?
+REQ-103,FAM-52,train,en,fees,How much is the annual grant for the indigent student supplement?
+REQ-104,FAM-52,train,pcm,fees,How much be di annual grant for indigent student supplement?
+REQ-105,FAM-53,train,en,fees,What is the grant amount approved for physically challenged students?
+REQ-106,FAM-53,train,pcm,fees,How much grant dem approve for physically challenged students?
+REQ-107,FAM-54,train,en,fees,Can I collect my approved bursary grant in cash at the Bursary counter?
+REQ-108,FAM-54,train,pcm,fees,I fit collect my approved bursary money as cash for Bursary counter?
+REQ-109,FAM-55,train,en,fees,Is the bursary paid in installments or as a single lump-sum transfer?
+REQ-110,FAM-55,train,pcm,fees,Dem dey pay di bursary small-small abi na one-time lump sum transfer?
+REQ-111,FAM-56,val,en,fees,Why is the STEM bursary grant higher than the standard undergraduate grant?
+REQ-112,FAM-56,val,pcm,fees,Why STEM bursary grant plenty pass di standard undergraduate grant?
+REQ-113,FAM-57,val,en,fees,How do indigent applicants bypass the portal processing fee payment?
+REQ-114,FAM-57,val,pcm,fees,How indigent applicants dey bypass dat portal processing fee payment?
+REQ-115,FAM-58,test,en,fees,Compare the processing fee and annual award for STEM versus Arts students.
+REQ-116,FAM-58,test,pcm,fees,Compare di processing fee and yearly grant for STEM versus Arts students.
+REQ-117,FAM-59,test,en,fees,How much grant money does a physically challenged applicant pay to apply and receive?
+REQ-118,FAM-59,test,pcm,fees,How much physically challenged applicant dey pay to apply and how much dem go collect?
+REQ-119,FAM-60,test,en,fees,Can I get a refund on my Remita RRR fee if I change my mind after paying?
+REQ-120,FAM-60,test,pcm,fees,I fit collect refund for my Remita RRR fee if I change my mind after I don pay?
