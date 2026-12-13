@@ -1,7 +1,7 @@
 # Project Capstone Group 45 
 # CampusDesk AI — Bilingual Bursary Helpdesk## 
 # ArchitectureOverview```[Typed / Voice Input (EN / PCM)]      
-# (if voice: ASR -> Editable Transcript)[Intent Classifier: TF-IDF+LogReg vs. bert-base-multilingual-cased]       
+# (if voice: ASR -> Editable Transcript)[Intent Classifier: TF-IDF + Logistic Regression]       
 # (predicted intent guides retrieval + boosts amendment/relevant chunks)[Passage Retriever: Top-3 chunks with stable IDs (NOTICE_ID_DATE_SECTION)]    
 # (grounded synthesis + Notice B amendment override + unknown/partial check)[Answer + [A][B] Citations + Source Passages in Chosen Language]```## Quick Start
 # 1. Install dependencies: `pip install pandas scikit-learn transformers torch gradio`
